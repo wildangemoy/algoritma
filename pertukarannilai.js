@@ -3,7 +3,7 @@ const prompt = require("prompt-sync")({ sigint: true });
 let x = Number(prompt('Input angka pertama: '));
 let y = Number(prompt('Input angka kedua: '));
 
-//cara ke 1 dengan menambah variaebel baru
+// cara ke 1 dengan menambah variaebel baru
 // let z = y;
 // y = x;
 // x = z;
